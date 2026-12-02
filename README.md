@@ -25,5 +25,5 @@ Welcome to my Security Operations Center (SOC) portfolio. Following my completio
 * **[Splunk SPL Detection Library](./03-Detection-Rules-and-Queries/Splunk-SPL-Queries.md)** — Custom search queries for suspicious process creation, failed logins, and network anomalies.
 
 ## 📫 Connect With Me
-* **LinkedIn:** [[Your LinkedIn URL]](https://www.linkedin.com/feed/foryou/?contentTrackingId=tvLqHV1dQT6C4Y18mK1luA%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product)
+* **LinkedIn:** [LinkedIn Logo]](https://www.linkedin.com/feed/foryou/?contentTrackingId=tvLqHV1dQT6C4Y18mK1luA%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product)
 * **Certifications:** Google Cybersecurity Certificate
