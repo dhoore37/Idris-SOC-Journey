@@ -1,5 +1,7 @@
 # 🛡️ 90-Day SOC Analyst Portfolio
 
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/idris-muhumed/)
+
 Welcome to my Security Operations Center (SOC) portfolio. Following my completion of the **Google Cybersecurity Certificate**, I built this repository to document my hands-on alert triage, homelab engineering, and incident response investigations during the **90-Day SOC Accelerator Program**.
 
 ## 🔧 Core Tools & Technologies
@@ -24,5 +26,6 @@ Welcome to my Security Operations Center (SOC) portfolio. Following my completio
 * **[Splunk SPL Detection Library](./03-Detection-Rules-and-Queries/Splunk-SPL-Queries.md)** — Custom search queries for suspicious process creation, failed logins, and network anomalies.
 
 ## 📫 Connect With Me
-* **LinkedIn:** [Your LinkedIn URL]
+* **LinkedIn:** [Idris Muhumed on LinkedIn](https://www.linkedin.com/in/idris-muhumed/)
 * **Certifications:** Google Cybersecurity Certificate
+
